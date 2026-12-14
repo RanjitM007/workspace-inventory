@@ -1,17 +1,33 @@
 [build-system]
-requires = ["setuptools>=61", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "workspace_inventory"
+name = "workspace-inventory"
 version = "0.1.0"
 description = "Small Databricks workspace table and workflow inventory utilities"
 readme = "README.md"
 requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ranjit M", email = "your-email@example.com" }]
+keywords = ["databricks", "unity-catalog", "inventory", "workflows"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+]
 dependencies = ["databricks-sdk"]
 
+[project.urls]
+Homepage = "https://github.com/RanjitM007/workspace-inventory"
+Issues = "https://github.com/RanjitM007/workspace-inventory/issues"
+
 [project.optional-dependencies]
-dev = ["build", "pytest>=7"]
+dev = ["build", "twine", "pytest>=7"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
