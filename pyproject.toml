@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "workspace-inventory"
-version = "0.1.0"
+version = "0.1.1"
 description = "Small Databricks workspace table and workflow inventory utilities"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Ranjit M", email = "your-email@example.com" }]
+authors = [{ name = "Ranjit M" }]
 keywords = ["databricks", "unity-catalog", "inventory", "workflows"]
 classifiers = [
     "Programming Language :: Python :: 3",
